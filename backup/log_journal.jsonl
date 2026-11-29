@@ -800,3 +800,11 @@
 {"type": "finance_reconcile", "logged": "2026-11-23", "range": "2026-10-31..2026-11-23", "savings": 87822.67, "checking_incl_processing": 157.13, "bofaNow": 87979.80, "card_8337_owed_incl_pending": 643.09, "card_purchases": 2733.33, "card_payments": 2090.24, "note": "~130 txns from screenshots; buckets nyc1/dc/nyc2 added"}
 {"type": "finance_edit", "logged": "2026-11-23", "changes": "Akif $1,005 = NVIDIA shares (Investment, stocks account); MLP $4,100 = Patagonia venture Mar 2027 bucket; Oscar $122 = Eagles game; incoming Zelles = friend paybacks (negative Dining); nyc2 bucket = Thanksgiving NYC + Niagara Nov 23-29"}
 {"type": "finance_receivable", "logged": "2026-11-23", "name": "Friend DC/Philly weekend share", "gross": 212.99, "visa_fee_offset": 60, "net": 152.99}
+{"type": "weight", "date": "2026-11-29", "profile": "samir", "weight": 82.9, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Eggs x4", "calories": 280, "protein": 24, "carbs": 2, "fat": 20, "sort_order": 0, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Olive oil spray", "calories": 20, "protein": 0, "carbs": 0, "fat": 2, "sort_order": 1, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Butter ~10g", "calories": 72, "protein": 0, "carbs": 0, "fat": 8, "sort_order": 2, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Red onion (a little)", "calories": 10, "protein": 0, "carbs": 2, "fat": 0, "sort_order": 3, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Pepperoni (label)", "calories": 35, "protein": 3, "carbs": 0, "fat": 3, "sort_order": 4, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Baguette (label)", "calories": 110, "protein": 4, "carbs": 22, "fat": 1, "sort_order": 5, "logged_at": "2026-11-29T15:54:14"}
+{"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 527, "protein": 31, "carbs": 26, "fat": 34, "logged_at": "2026-11-29T15:54:14"}
