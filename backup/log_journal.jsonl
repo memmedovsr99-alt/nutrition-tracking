@@ -818,3 +818,5 @@
 {"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 1835, "protein": 95, "carbs": 180, "fat": 84, "logged_at": "2026-11-29T22:44:50"}
 {"date": "2026-11-29", "profile": "samir", "meal": "Snack", "name": "Protein bar", "calories": 140, "protein": 17, "carbs": 14, "fat": 4, "sort_order": 13, "logged_at": "2026-11-29T23:15:59"}
 {"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 1975, "protein": 112, "carbs": 194, "fat": 88, "logged_at": "2026-11-29T23:15:59"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "Cocktail shrimp (300 kcal)", "calories": 300, "protein": 51, "carbs": 10, "fat": 6, "sort_order": 14, "logged_at": "2026-11-29T23:43:44"}
+{"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 2275, "protein": 163, "carbs": 204, "fat": 94, "logged_at": "2026-11-29T23:43:44"}
