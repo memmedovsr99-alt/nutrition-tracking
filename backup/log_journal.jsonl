@@ -808,3 +808,11 @@
 {"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Pepperoni (label)", "calories": 35, "protein": 3, "carbs": 0, "fat": 3, "sort_order": 4, "logged_at": "2026-11-29T15:54:14"}
 {"date": "2026-11-29", "profile": "samir", "meal": "Breakfast", "name": "Baguette (label)", "calories": 110, "protein": 4, "carbs": 22, "fat": 1, "sort_order": 5, "logged_at": "2026-11-29T15:54:14"}
 {"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 527, "protein": 31, "carbs": 26, "fat": 34, "logged_at": "2026-11-29T15:54:14"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Snack", "name": "Chips", "calories": 150, "protein": 2, "carbs": 15, "fat": 10, "sort_order": 6, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Snack", "name": "Apple (medium)", "calories": 95, "protein": 0, "carbs": 25, "fat": 0, "sort_order": 7, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "TJ ready meal: chicken skewers + glass noodles w/ veg (label)", "calories": 810, "protein": 58, "carbs": 70, "fat": 33, "sort_order": 8, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "Cucumber pickles", "calories": 50, "protein": 0, "carbs": 10, "fat": 1, "sort_order": 9, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "Olives", "calories": 50, "protein": 0, "carbs": 1, "fat": 5, "sort_order": 10, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Snack", "name": "Rice cakes", "calories": 120, "protein": 2, "carbs": 26, "fat": 1, "sort_order": 11, "logged_at": "2026-11-29T22:44:50"}
+{"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "Large tomato", "calories": 33, "protein": 2, "carbs": 7, "fat": 0, "sort_order": 12, "logged_at": "2026-11-29T22:44:50"}
+{"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 1835, "protein": 95, "carbs": 180, "fat": 84, "logged_at": "2026-11-29T22:44:50"}
