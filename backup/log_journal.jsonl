@@ -820,3 +820,9 @@
 {"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 1975, "protein": 112, "carbs": 194, "fat": 88, "logged_at": "2026-11-29T23:15:59"}
 {"date": "2026-11-29", "profile": "samir", "meal": "Dinner", "name": "Cocktail shrimp (300 kcal)", "calories": 300, "protein": 51, "carbs": 10, "fat": 6, "sort_order": 14, "logged_at": "2026-11-29T23:43:44"}
 {"type": "daily_total", "date": "2026-11-29", "profile": "samir", "calories": 2275, "protein": 163, "carbs": 204, "fat": 94, "logged_at": "2026-11-29T23:43:44"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Lunch", "name": "TJ shawarma bowl (label)", "calories": 400, "protein": 20, "carbs": 45, "fat": 15, "sort_order": 0, "logged_at": "2026-12-02T18:16:45"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Pumpkin spice latte", "calories": 390, "protein": 14, "carbs": 52, "fat": 14, "sort_order": 1, "logged_at": "2026-12-02T18:16:45"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "TJ chicken soup (label kcal)", "calories": 290, "protein": 18, "carbs": 28, "fat": 11, "sort_order": 2, "logged_at": "2026-12-02T18:16:45"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Banana (medium)", "calories": 105, "protein": 1, "carbs": 27, "fat": 0, "sort_order": 3, "logged_at": "2026-12-02T18:16:45"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Rice cakes", "calories": 120, "protein": 2, "carbs": 26, "fat": 1, "sort_order": 4, "logged_at": "2026-12-02T18:16:45"}
+{"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 1305, "protein": 55, "carbs": 178, "fat": 41, "logged_at": "2026-12-02T18:16:45"}
