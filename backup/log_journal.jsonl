@@ -826,3 +826,5 @@
 {"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Banana (medium)", "calories": 105, "protein": 1, "carbs": 27, "fat": 0, "sort_order": 3, "logged_at": "2026-12-02T18:16:45"}
 {"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Rice cakes", "calories": 120, "protein": 2, "carbs": 26, "fat": 1, "sort_order": 4, "logged_at": "2026-12-02T18:16:45"}
 {"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 1305, "protein": 55, "carbs": 178, "fat": 41, "logged_at": "2026-12-02T18:16:45"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Protein gummy (label)", "calories": 40, "protein": 10, "carbs": 0, "fat": 0, "sort_order": 5, "logged_at": "2026-12-02T18:17:35"}
+{"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 1345, "protein": 65, "carbs": 178, "fat": 41, "logged_at": "2026-12-02T18:17:35"}
