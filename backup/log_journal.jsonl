@@ -836,3 +836,4 @@
 {"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Pasta (300 kcal)", "calories": 300, "protein": 11, "carbs": 60, "fat": 2, "sort_order": 11, "logged_at": "2026-12-02T23:26:15.303986"}
 {"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Sauce", "calories": 50, "protein": 1, "carbs": 8, "fat": 2, "sort_order": 12, "logged_at": "2026-12-02T23:26:15.303986"}
 {"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 2532, "protein": 167, "carbs": 254, "fat": 95, "logged_at": "2026-12-02T23:26:15.303986"}
+{"type": "checkin", "date": "2026-12-02", "profile": "samir", "training": true, "training_type": "Boxing 60 min", "logged_at": "2026-12-02T23:26:21.817399"}
