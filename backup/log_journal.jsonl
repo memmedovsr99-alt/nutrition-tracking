@@ -828,3 +828,11 @@
 {"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 1305, "protein": 55, "carbs": 178, "fat": 41, "logged_at": "2026-12-02T18:16:45"}
 {"date": "2026-12-02", "profile": "samir", "meal": "Snack", "name": "Protein gummy (label)", "calories": 40, "protein": 10, "carbs": 0, "fat": 0, "sort_order": 5, "logged_at": "2026-12-02T18:17:35"}
 {"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 1345, "protein": 65, "carbs": 178, "fat": 41, "logged_at": "2026-12-02T18:17:35"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Ground turkey (label, 680/88P)", "calories": 680, "protein": 88, "carbs": 0, "fat": 36, "sort_order": 6, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Onion (half)", "calories": 22, "protein": 1, "carbs": 5, "fat": 0, "sort_order": 7, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Garlic (3 cloves)", "calories": 13, "protein": 1, "carbs": 3, "fat": 0, "sort_order": 8, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Olive oil spray", "calories": 50, "protein": 0, "carbs": 0, "fat": 6, "sort_order": 9, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Butter 10g", "calories": 72, "protein": 0, "carbs": 0, "fat": 8, "sort_order": 10, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Pasta (300 kcal)", "calories": 300, "protein": 11, "carbs": 60, "fat": 2, "sort_order": 11, "logged_at": "2026-12-02T23:26:15.303986"}
+{"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Sauce", "calories": 50, "protein": 1, "carbs": 8, "fat": 2, "sort_order": 12, "logged_at": "2026-12-02T23:26:15.303986"}
+{"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 2532, "protein": 167, "carbs": 254, "fat": 95, "logged_at": "2026-12-02T23:26:15.303986"}
