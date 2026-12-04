@@ -839,3 +839,7 @@
 {"type": "checkin", "date": "2026-12-02", "profile": "samir", "training": true, "training_type": "Boxing 60 min", "logged_at": "2026-12-02T23:26:21.817399"}
 {"type": "weight", "date": "2026-12-04", "profile": "samir", "weight": 82.0, "logged_at": "2026-12-04T14:27:04.171412"}
 {"type": "wyze_scan", "date": "2026-12-04", "time": "09:33", "profile": "samir", "weight": 82.0, "pbf": 21.2, "bfm": 17.4, "smm": 36.9, "muscle_mass": 60.4, "lbm": 64.6, "tbw": 47.4, "protein": 13.0, "bone": 4.3, "visceral_fat": 6, "bmr": 1767, "bmi": 25.6, "subcutaneous_fat_pct": 15.2, "device": "Wyze scale (BIA, not InBody)", "logged_at": "2026-12-04T14:27:04.171412"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Breakfast", "name": "Boiled eggs (x4)", "calories": 288, "protein": 25, "carbs": 2, "fat": 19, "sort_order": 0, "logged_at": "2026-12-04T14:28:39.179272"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Pineapple 1 lb (454g)", "calories": 227, "protein": 2, "carbs": 60, "fat": 1, "sort_order": 1, "logged_at": "2026-12-04T14:28:39.179272"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Blackberries 6 oz (170g)", "calories": 73, "protein": 2, "carbs": 16, "fat": 1, "sort_order": 2, "logged_at": "2026-12-04T14:28:39.179272"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 588, "protein": 29, "carbs": 78, "fat": 21, "logged_at": "2026-12-04T14:28:39.179272"}
