@@ -850,3 +850,5 @@
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1663, "protein": 144, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T17:38:17.895011"}
 {"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Protein gummy (label)", "calories": 40, "protein": 10, "carbs": 0, "fat": 0, "sort_order": 7, "logged_at": "2026-12-04T18:47:24.674662"}
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1703, "protein": 154, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T18:47:24.674662"}
+{"type": "correction", "date": "2026-12-04", "profile": "samir", "id": 1138, "from": {"name": "Chicken drumsticks x5, skinless, mid-large (~375g meat)", "calories": 580, "protein": 105, "carbs": 0, "fat": 20}, "to": {"name": "Chicken drumsticks x5, skinless (1.4 lb pack \u2192 ~375g raw meat)", "calories": 445, "protein": 77, "carbs": 0, "fat": 14}, "logged_at": "2026-12-04T18:49:33.900570"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1568, "protein": 126, "carbs": 189, "fat": 36, "logged_at": "2026-12-04T18:49:33.900570"}
