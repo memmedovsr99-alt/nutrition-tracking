@@ -843,3 +843,8 @@
 {"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Pineapple 1 lb (454g)", "calories": 227, "protein": 2, "carbs": 60, "fat": 1, "sort_order": 1, "logged_at": "2026-12-04T14:28:39.179272"}
 {"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Blackberries 6 oz (170g)", "calories": 73, "protein": 2, "carbs": 16, "fat": 1, "sort_order": 2, "logged_at": "2026-12-04T14:28:39.179272"}
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 588, "protein": 29, "carbs": 78, "fat": 21, "logged_at": "2026-12-04T14:28:39.179272"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Rice cake (60)", "calories": 60, "protein": 1, "carbs": 13, "fat": 0, "sort_order": 3, "logged_at": "2026-12-04T17:38:17.895011"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Chicken drumsticks x5, skinless, mid-large (~375g meat)", "calories": 580, "protein": 105, "carbs": 0, "fat": 20, "sort_order": 4, "logged_at": "2026-12-04T17:38:17.895011"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Yellow potato 500g raw", "calories": 385, "protein": 9, "carbs": 85, "fat": 1, "sort_order": 5, "logged_at": "2026-12-04T17:38:17.895011"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Ketchup", "calories": 50, "protein": 0, "carbs": 13, "fat": 0, "sort_order": 6, "logged_at": "2026-12-04T17:38:17.895011"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1663, "protein": 144, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T17:38:17.895011"}
