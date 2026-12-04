@@ -848,3 +848,5 @@
 {"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Yellow potato 500g raw", "calories": 385, "protein": 9, "carbs": 85, "fat": 1, "sort_order": 5, "logged_at": "2026-12-04T17:38:17.895011"}
 {"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Ketchup", "calories": 50, "protein": 0, "carbs": 13, "fat": 0, "sort_order": 6, "logged_at": "2026-12-04T17:38:17.895011"}
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1663, "protein": 144, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T17:38:17.895011"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Protein gummy (label)", "calories": 40, "protein": 10, "carbs": 0, "fat": 0, "sort_order": 7, "logged_at": "2026-12-04T18:47:24.674662"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1703, "protein": 154, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T18:47:24.674662"}
