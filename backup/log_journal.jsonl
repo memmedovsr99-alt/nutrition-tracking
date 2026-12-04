@@ -837,3 +837,5 @@
 {"date": "2026-12-02", "profile": "samir", "meal": "Dinner", "name": "Sauce", "calories": 50, "protein": 1, "carbs": 8, "fat": 2, "sort_order": 12, "logged_at": "2026-12-02T23:26:15.303986"}
 {"type": "daily_total", "date": "2026-12-02", "profile": "samir", "calories": 2532, "protein": 167, "carbs": 254, "fat": 95, "logged_at": "2026-12-02T23:26:15.303986"}
 {"type": "checkin", "date": "2026-12-02", "profile": "samir", "training": true, "training_type": "Boxing 60 min", "logged_at": "2026-12-02T23:26:21.817399"}
+{"type": "weight", "date": "2026-12-04", "profile": "samir", "weight": 82.0, "logged_at": "2026-12-04T14:27:04.171412"}
+{"type": "wyze_scan", "date": "2026-12-04", "time": "09:33", "profile": "samir", "weight": 82.0, "pbf": 21.2, "bfm": 17.4, "smm": 36.9, "muscle_mass": 60.4, "lbm": 64.6, "tbw": 47.4, "protein": 13.0, "bone": 4.3, "visceral_fat": 6, "bmr": 1767, "bmi": 25.6, "subcutaneous_fat_pct": 15.2, "device": "Wyze scale (BIA, not InBody)", "logged_at": "2026-12-04T14:27:04.171412"}
