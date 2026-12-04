@@ -1178,7 +1178,8 @@ function scanMetricsHtml(s) {
     <div class="scan-metric"><span class="scan-metric-name">Lean Mass</span><span class="scan-metric-val">${s.lbm} kg</span></div>
     <div class="scan-metric"><span class="scan-metric-name">Body Water</span><span class="scan-metric-val" style="color:#38bdf8">${s.tbw} kg</span></div>
     <div class="scan-metric"><span class="scan-metric-name">BMR</span><span class="scan-metric-val">${s.bmr} kcal</span></div>
-    <div class="scan-metric"><span class="scan-metric-name">BMI</span><span class="scan-metric-val">${s.bmi}</span></div>`;
+    <div class="scan-metric"><span class="scan-metric-name">BMI</span><span class="scan-metric-val">${s.bmi}</span></div>${s.visceral_fat != null ? `
+    <div class="scan-metric"><span class="scan-metric-name">Visceral Fat</span><span class="scan-metric-val">${s.visceral_fat}</span></div>` : ''}`;
 }
 
 function deltaRowHtml(label, v1, v2, unit, lowerIsBetter) {
@@ -1200,9 +1201,15 @@ function deltaRowHtml(label, v1, v2, unit, lowerIsBetter) {
 function renderInBody() {
   const el = document.getElementById('inbody-content');
   if (!el || !INBODY_SCANS.length) return;
-  const scans = [...INBODY_SCANS].sort((a,b) => new Date(a.date)-new Date(b.date));
+  const byDate = (a,b) => new Date(a.date)-new Date(b.date);
+  // InBody and the Wyze home scale measure differently, so progress is only
+  // ever computed within one device. Wyze sits beside InBody for reference.
+  const scans = INBODY_SCANS.filter(s => (s.device || 'inbody') === 'inbody').sort(byDate);
+  const wyze  = INBODY_SCANS.filter(s => s.device === 'wyze').sort(byDate);
+  if (!scans.length) return;
   const s1 = scans[0];
   const s2 = scans[scans.length - 1];
+  const w1 = wyze[0], w2 = wyze[wyze.length - 1];
 
   // Progress toward target body fat
   const startPbf = s1.pbf, currentPbf = s2.pbf, targetPbf = INBODY_TARGET.pbf;
@@ -1214,17 +1221,30 @@ function renderInBody() {
 
   el.innerHTML = `
     <div class="inbody-grid">
-      <div class="scan-card">
+      ${w2 ? '' : `<div class="scan-card">
         <div class="scan-date">📅 ${fmtDate(s1.date)}</div>
         ${scanMetricsHtml(s1)}
-      </div>
-      <div class="scan-card latest">
-        <div class="scan-date">📅 ${fmtDate(s2.date)} · Latest</div>
+      </div>`}
+      <div class="scan-card${w2 ? '' : ' latest'}">
+        <div class="scan-date">InBody · ${fmtDate(s2.date)}</div>
         ${scanMetricsHtml(s2)}
       </div>
+      ${w2 ? `<div class="scan-card latest">
+        <div class="scan-date">Wyze scale · ${fmtDate(w2.date)}</div>
+        ${scanMetricsHtml(w2)}
+      </div>` : ''}
     </div>
+    ${w2 ? `<div style="font-size:0.68rem;color:var(--muted);margin:-6px 0 14px">Different machines read body fat differently. Compare Wyze with Wyze and InBody with InBody.</div>` : ''}
+    ${wyze.length > 1 ? `
+    <h2 style="margin-bottom:10px">Wyze · ${fmtDateShort(w1.date)} → ${fmtDateShort(w2.date)}</h2>
+    <div style="margin-bottom:16px">
+      ${deltaRowHtml('Weight',       w1.weight, w2.weight, ' kg', true)}
+      ${deltaRowHtml('Body Fat %',   w1.pbf,    w2.pbf,    '%',   true)}
+      ${deltaRowHtml('Fat Mass',     w1.bfm,    w2.bfm,    ' kg', true)}
+      ${deltaRowHtml('Muscle (SMM)', w1.smm,    w2.smm,    ' kg', false)}
+    </div>` : ''}
 
-    <h2 style="margin-bottom:10px">Progress · ${fmtDateShort(s1.date)} → ${fmtDateShort(s2.date)}</h2>
+    <h2 style="margin-bottom:10px">InBody · ${fmtDateShort(s1.date)} → ${fmtDateShort(s2.date)}</h2>
     <div style="margin-bottom:16px">
       ${deltaRowHtml('Weight',           s1.weight, s2.weight, ' kg', true)}
       ${deltaRowHtml('Body Fat %',       s1.pbf,    s2.pbf,    '%',   true)}
@@ -1798,7 +1818,7 @@ function renderWeightLog() {
         <button id="weight-show-more" style="display:none;width:100%;margin-top:8px;padding:8px;background:transparent;border:1px solid var(--border);border-radius:8px;color:var(--muted);font-size:0.75rem;font-weight:600;cursor:pointer;letter-spacing:0.5px"></button>
       </div>
     </div>
-    <div class="section-title" style="margin-top:0">🏋️ Body Composition (InBody)</div>
+    <div class="section-title" style="margin-top:0">🏋️ Body Composition (InBody + Wyze)</div>
     <div class="card"><div id="inbody-content"></div></div>
   </div>
 
