@@ -852,3 +852,6 @@
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1703, "protein": 154, "carbs": 189, "fat": 42, "logged_at": "2026-12-04T18:47:24.674662"}
 {"type": "correction", "date": "2026-12-04", "profile": "samir", "id": 1138, "from": {"name": "Chicken drumsticks x5, skinless, mid-large (~375g meat)", "calories": 580, "protein": 105, "carbs": 0, "fat": 20}, "to": {"name": "Chicken drumsticks x5, skinless (1.4 lb pack \u2192 ~375g raw meat)", "calories": 445, "protein": 77, "carbs": 0, "fat": 14}, "logged_at": "2026-12-04T18:49:33.900570"}
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 1568, "protein": 126, "carbs": 189, "fat": 36, "logged_at": "2026-12-04T18:49:33.900570"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Atlantic salmon TJ, 0.84 lb w/ skin, skin removed (~345g raw)", "calories": 718, "protein": 70, "carbs": 0, "fat": 46, "sort_order": 8, "logged_at": "2026-12-04T21:53:03.730528"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Persimmon, large, peeled (~200g)", "calories": 140, "protein": 1, "carbs": 37, "fat": 0, "sort_order": 9, "logged_at": "2026-12-04T21:53:03.730528"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 2426, "protein": 197, "carbs": 226, "fat": 82, "logged_at": "2026-12-04T21:53:03.730528"}
