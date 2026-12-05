@@ -855,3 +855,5 @@
 {"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Atlantic salmon TJ, 0.84 lb w/ skin, skin removed (~345g raw)", "calories": 718, "protein": 70, "carbs": 0, "fat": 46, "sort_order": 8, "logged_at": "2026-12-04T21:53:03.730528"}
 {"date": "2026-12-04", "profile": "samir", "meal": "Snack", "name": "Persimmon, large, peeled (~200g)", "calories": 140, "protein": 1, "carbs": 37, "fat": 0, "sort_order": 9, "logged_at": "2026-12-04T21:53:03.730528"}
 {"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 2426, "protein": 197, "carbs": 226, "fat": 82, "logged_at": "2026-12-04T21:53:03.730528"}
+{"date": "2026-12-04", "profile": "samir", "meal": "Dinner", "name": "Salad: half red onion, parsley, cherry tomatoes, lemon (no oil)", "calories": 60, "protein": 2, "carbs": 12, "fat": 0, "sort_order": 10, "logged_at": "2026-12-04T21:57:56.017625"}
+{"type": "daily_total", "date": "2026-12-04", "profile": "samir", "calories": 2486, "protein": 199, "carbs": 238, "fat": 82, "logged_at": "2026-12-04T21:57:56.017625"}
