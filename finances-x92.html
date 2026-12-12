@@ -654,7 +654,7 @@ const DATA = {
     endDate:   "2027-05-15",     // horizon = end of academic year (approx graduation)
     // Money IN HAND today = bank + card + cash (all liquid accounts combined)
     startingBalance: 42980.77,   // 42,570.18 bank + 105.59 card + 305 cash (bank incl. +$395.18 reconciliation so computed BofA ties to actual statement as of 2026-08-22: savings $146,766.78 + checking $1,500 = $148,266.78; absorbs AZN/CNY rounding + minor deltas)
-    accounts: { bank: 42570.18, card: 105.59, cash: 1221, venmo: 0, rewards: 0, azn: 31.93, stocks: 1005 },   // 2026-12-11: cash = 1,021 + $200 ATM (Niagara, Nov 26), cash spending not deducted until Samir recounts   // 2026-11-23: NVIDIA bought Nov 10 ($1,005 via Akif)   // 2026-11-02: friend repaid $60 into Venmo   // 2026-11-02: 172.35 AZN paid off an Azerbaijani credit card → 54.27 AZN left @ 1.70   // 2026-10-31: $302.62 cashback redeemed and $292 Venmo both moved into savings   // cash counted 2026-10-30: $1,021 (was $1,248 on 2026-09-21; the $227 difference is logged as cash spending below)
+    accounts: { bank: 42570.18, card: 105.59, cash: 1526, venmo: 0, rewards: 0, azn: 31.93, stocks: 1005 },   // 2026-12-11: cash counted by Samir = $1,526   // 2026-11-23: NVIDIA bought Nov 10 ($1,005 via Akif)   // 2026-11-02: friend repaid $60 into Venmo   // 2026-11-02: 172.35 AZN paid off an Azerbaijani credit card → 54.27 AZN left @ 1.70   // 2026-10-31: $302.62 cashback redeemed and $292 Venmo both moved into savings   // cash counted 2026-10-30: $1,021 (was $1,248 on 2026-09-21; the $227 difference is logged as cash spending below)
     // Scholarship context (tuition portion is NOT spendable — excluded from Balance Left)
     scholarshipTotal:   111008,
     scholarshipTuition: 63008,   // paid direct to Penn, not counted
@@ -668,7 +668,9 @@ const DATA = {
 
   // Money coming IN. received:false = committed but not in the bank yet (feeds "Coming In").
   income: [
-    { date:"2026-11-23", source:"Friend — share of DC + Philly weekend", amount:212.99, emoji:"🤝", received:false, note:"Half of: Avis $131.85 + Sunoco $50.06 + Patagonia $157.99 + Angelo's $46.44 + DoorDash Sabrina's $39.63 = $425.97 / 2. Net of the $60 visa fees he paid for Samir → he pays $152.99." },
+    { date:"2026-11-23", source:"Friend — share of DC + Philly weekend", amount:212.99, emoji:"🤝", received:true, note:"SETTLED 2026-12-11 — netted in the Niagara settlement, $52 carried forward. Half of: Avis $131.85 + Sunoco $50.06 + Patagonia $157.99 + Angelo's $46.44 + DoorDash Sabrina's $39.63 = $425.97 / 2. Net of the $60 visa fees he paid for Samir → he pays $152.99." },
+    { date:"2026-12-11", source:"Friend — net balance after Niagara", amount:52, emoji:"🤝", received:false, note:"Friend owes $622.38 (DC/Philly $212.99 + half of $818.77 shared Niagara costs $409.39) minus $570.50 (visa $60 + $288 trip costs + $35 bet + $187.50 casino share) = $51.88, agreed as $52" },
+    { date:"2026-11-28", source:"Casino win — Niagara (my half, cash)", amount:137.50, emoji:"🎰", received:true, note:"Put in $450 ($400 Samir, $50 friend), ended with $725, win $275 split evenly. Samir kept the cash; friend's $187.50 is netted in the settlement" },
     { date:"2026-11-10", source:"NVIDIA shares (holding, cost basis)", amount:1005, emoji:"📈", received:true, account:"stocks", note:"Bought via Akif with the Nov 10 Zelle — an asset, not spending. Update accounts.stocks if you want market value." },
     { date:"2026-08-22", source:"McKinsey Scholarship (living)", amount:48000, emoji:"🎓", received:true, note:"$48k living portion of the $111,008 award — received into BofA (−$15 commission, logged as expense)" },
     { date:"2026-08-10", source:"Halluminate — receivable",       amount:4625,  emoji:"💻", received:true, note:"Owed to Samir — reduced by $3,000 on 2026-08-22; received 2026-08-22" },
@@ -1289,7 +1291,7 @@ const DATA = {
     { date:"2026-11-21", category:"Dining", name:"Paid back by friend (Yuancong Xie)", amount:-27.50, bucket:null, paid:true, note:"Checking 6553 — friend repaid their share of something Samir paid (nets against spending)" },
     { date:"2026-11-21", category:"Dining", name:"Paid back by friend (Shahaf Shraga)", amount:-27.50, bucket:null, paid:true, note:"Checking 6553 — friend repaid their share of something Samir paid (nets against spending)" },
     { date:"2026-11-23", category:"Dining", name:"Paid back by friend (Shahaf Shraga)", amount:-14.50, bucket:null, paid:true, note:"Checking 6553 — friend repaid their share of something Samir paid (nets against spending)" },
-    { date:"2026-11-23", category:"Fees", name:"Visa fees (paid by friend — owed to him)", amount:60, bucket:null, paid:false, daily:false, emoji:"🛂", note:"Friend paid Samir's visa fees; netted against his DC/Philly weekend share (receivable $212.99 − $60 = $152.99)" },
+    { date:"2026-11-23", category:"Fees", name:"Visa fees (paid by friend — owed to him)", amount:60, bucket:null, paid:true, daily:false, emoji:"🛂", note:"SETTLED 2026-12-11 in the Niagara settlement. Friend paid Samir's visa fees; netted against his DC/Philly weekend share (receivable $212.99 − $60 = $152.99)" },
     // ── Nov 23 → Dec 11 reconciliation (savings 6731 + checking 6553 chains verified to the cent; card verified through Dec 7, newer card charges still to come) ──
     { date:"2026-11-24", category:"Transport", name:"Amtrak (PayPal) — refund", amount:-24, bucket:"nyc2", paid:true, note:"Checking 6553" },
     { date:"2026-11-24", category:"Subscriptions", name:"DoorDash DashPass", amount:9.99, bucket:null, paid:true, note:"Checking 6553" },
@@ -1380,6 +1382,14 @@ const DATA = {
     { date:"2026-12-07", category:"Food", name:"Wawa (Bristol PA)", amount:9.31, bucket:"nyc3", paid:true, inBalance:false, note:"BofA card #8337" },
     { date:"2026-12-07", category:"Transport", name:"Wawa — gas (Bristol PA)", amount:44.97, bucket:"nyc3", paid:true, inBalance:false, note:"BofA card #8337" },
     { date:"2026-12-07", category:"Food", name:"Wawa (Kearny NJ)", amount:4.89, bucket:"nyc3", paid:true, inBalance:false, note:"BofA card #8337" },
+    // ── Friend settlement + cash count, 2026-12-11. These net to the cash change ($1,221 → $1,526), so BofA is unaffected. ──
+    { date:"2026-11-29", category:"Travel", name:"Niagara costs friend paid (my half)", amount:288, bucket:"nyc2", paid:true, daily:false, emoji:"🤝", note:"Friend paid; settled by netting 2026-12-11" },
+    { date:"2026-11-29", category:"Fun", name:"Bet (paid by friend)", amount:35, bucket:"nyc2", paid:true, daily:false, emoji:"🎲", note:"Friend paid; settled by netting 2026-12-11" },
+    { date:"2026-11-29", category:"Travel", name:"Friend's half — Cambria + Canopy hotels", amount:-268.65, bucket:"nyc2", paid:true, daily:false, emoji:"🤝", note:"Half of $537.29; settled by netting 2026-12-11" },
+    { date:"2026-11-29", category:"Transport", name:"Friend's half — gas", amount:-27.63, bucket:"nyc2", paid:true, daily:false, emoji:"🤝", note:"Half of $55.27; settled by netting 2026-12-11" },
+    { date:"2026-11-29", category:"Dining", name:"Friend's half — restaurants and coffee", amount:-113.11, bucket:"nyc2", paid:true, daily:false, emoji:"🤝", note:"Half of $226.21 (Anchor Bar, Naya, Adel's, Yellow Deli, Biladi, AG Travel Plaza, Dunkin); settled by netting 2026-12-11" },
+    { date:"2026-12-11", category:"Loan", name:"Friend — net balance still owed to me", amount:51.88, bucket:null, paid:true, daily:false, emoji:"🤝", note:"Money side of the $52 receivable ($51.88 before rounding) — not spending" },
+    { date:"2026-12-11", category:"Misc", name:"Cash spending (not itemized)", amount:20, bucket:null, paid:true, emoji:"💵", note:"Cash count: $1,021 − $200 casino stake + $725 = $1,546 expected, $1,526 counted" },
     { date:"2026-12-11", category:"Debt", name:"BofA card #8337 — owed", amount:205.66, bucket:null, paid:false, daily:false, emoji:"💳", note:"Card app 2026-12-11 current balance. Purchases itemized through Dec 7 (balance −$1.24); charges after that are ⚠️ not itemized yet, and pending ones may add to this." },
   ],
 
