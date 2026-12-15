@@ -668,6 +668,7 @@ const DATA = {
 
   // Money coming IN. received:false = committed but not in the bank yet (feeds "Coming In").
   income: [
+    { date:"2026-12-13", source:"Kamal — Apple Store (fronted on card)", amount:1632.04, emoji:"🍎", received:false, note:"Apple Fifth Avenue, card #8337, Dec 13 — owed back by Kamal at cost. Samir expects some profit on top; not counted until the amount is known" },
     { date:"2026-12-14", source:"Kamal — iPhone (fronted via AJ)", amount:1388, emoji:"📱", received:false, note:"Samir paid AJ (Adam Bilyeu) by Zelle $1,274 + $114 tax on Dec 14 for the iPhone 18 Pro Max — owed back by Kamal" },
     { date:"2026-12-15", source:"BofA card #8337 — overpaid (credit)", amount:236.59, emoji:"💳", received:false, note:"Card paid above what is owed. App shows −$196.40 incl. pending; minus likely duplicate holds (Giant $37.29 + SEPTA $2.90). Refresh at each reconciliation; not a payment to chase" },
     { date:"2026-12-11", source:"Interest (savings)", amount:3.11, emoji:"🏦", received:true, note:"Savings 6731" },
@@ -1441,7 +1442,7 @@ const DATA = {
     { date:"2026-12-14", category:"Subscriptions", name:"Claude (Anthropic)", amount:21.6, bucket:null, paid:true, note:"Checking 6553 — processing on Dec 15" },
     { date:"2026-12-14", category:"Transport", name:"Hertz prepaid (Jan 13–20, Miami → Austin, Kia Carnival)", amount:662.5, bucket:"westtrip", paid:true, inBalance:false, note:"BofA card #8337 — pending on Dec 15 — conf. L802EBF8778. Est. total $1,011.03, so about $348.53 more at pickup" },
     { date:"2026-12-14", category:"Transport", name:"Sixt prepaid (Jan 20–22, LA → Las Vegas, Camry)", amount:380.62, bucket:"westtrip", paid:true, inBalance:false, note:"BofA card #8337 — pending on Dec 15 — booking 9742664389" },
-    { date:"2026-12-13", category:"Misc", name:"Apple Store — Fifth Avenue", amount:1632.04, bucket:null, paid:true, inBalance:false, daily:false, emoji:"🍎", note:"BofA card #8337 — pending on Dec 15 — ❓ for whom? If Mina, make it a receivable" },
+    { date:"2026-12-13", category:"Loan", name:"Fronted for Kamal — Apple Store, Fifth Avenue", amount:1632.04, bucket:null, paid:true, inBalance:false, daily:false, emoji:"🍎", note:"BofA card #8337 — pending on Dec 15 — owed back by Kamal, $1,632.04 receivable" },
     { date:"2026-12-15", category:"Misc", name:"Cartier", amount:1175.9, bucket:null, paid:true, inBalance:false, daily:false, note:"BofA card #8337 — pending on Dec 15 — ❓ what for? (kept out of the allowance until known)" },
     { date:"2026-12-14", category:"Loan", name:"Fronted for Kamal — Zelle to AJ (Adam Bilyeu), iPhone 18 Pro Max", amount:1274, bucket:null, paid:true, daily:false, emoji:"🍎", note:"Savings 6731 — Apple order W1482381980 ($1,387.07 with tax). Part of Kamal's $1,388 receivable" },
     { date:"2026-12-14", category:"Loan", name:"Fronted for Kamal — Zelle to AJ (Adam Bilyeu), iPhone tax", amount:114, bucket:null, paid:true, daily:false, emoji:"🍎", note:"Savings 6731 — \"Forgot the tax\"; goes with the $1,274; part of Kamal's $1,388 receivable" },
